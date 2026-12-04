@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mr. O's Multi-Digit Multiplication</title>
+  <!-- tab icon (12/4): a teal tile with the up-and-down problem's look: a dashed regroup box, a × and the answer line -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230e7c66'/%3E%3Crect x='56' y='10' width='26' height='26' rx='5' fill='none' stroke='%23fde047' stroke-width='6' stroke-dasharray='9 6'/%3E%3Ctext x='38' y='70' font-size='60' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3E%C3%97%3C/text%3E%3Crect x='14' y='80' width='72' height='8' rx='4' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=dfd3b3f3">
+</head>
+<body>
+<main class="card">
+  <h1 id="main-title"><span class="t-who">Mr. O's</span> <span class="t-name"><span class="t-a">Multi-Digit</span> <span class="t-b">Multiplication</span></span></h1>
+
+  <!-- sign in -->
+  <section id="login-screen" class="screen">
+    <p class="sub">2-, 3- and 4-digit numbers · three ways · every step in a box</p>
+    <!-- the cover's art (Marcos 12/4, "three way cards"): one problem, 7 × 864 = 6,048, worked all three ways, drawn the way his board does it.
+         Like Math Fact Review's cards, a tap before signing in says to sign in first. -->
+    <div class="art" id="login-art"><button type="button" class="art-card short" data-art><svg viewBox="0 0 170 160" role="img" aria-label="The short way: 7 times 864 is 6,048" font-family="Courier New,monospace" font-weight="700"><rect x="64" y="8" width="18" height="20" rx="3" fill="#fff8ec" stroke="#b45309" stroke-dasharray="4 3"/><text x="73" y="24" font-size="15" fill="#b45309" text-anchor="middle">4</text><rect x="88" y="8" width="18" height="20" rx="3" fill="#fff8ec" stroke="#b45309" stroke-dasharray="4 3"/><text x="97" y="24" font-size="15" fill="#b45309" text-anchor="middle">2</text><text x="121" y="60" font-size="28" fill="#222" text-anchor="middle">4</text><text x="97" y="60" font-size="28" fill="#222" text-anchor="middle">6</text><text x="73" y="60" font-size="28" fill="#222" text-anchor="middle">8</text><text x="34" y="96" font-size="24" fill="#444" text-anchor="middle">×</text><circle cx="121" cy="87" r="15" fill="none" stroke="#1f6fd1" stroke-width="2.5"/><text x="121" y="97" font-size="26" fill="#1f6fd1" text-anchor="middle">7</text><line x1="22" y1="112" x2="140" y2="112" stroke="#333" stroke-width="3" stroke-linecap="round"/><text x="121" y="144" font-size="28" fill="#222" text-anchor="middle">8</text><text x="97" y="144" font-size="28" fill="#222" text-anchor="middle">4</text><text x="73" y="144" font-size="28" fill="#222" text-anchor="middle">0</text><text x="49" y="144" font-size="28" fill="#222" text-anchor="middle">6</text><rect x="33" y="119" width="102" height="34" rx="14" fill="none" stroke="#d62828" stroke-width="3"/></svg><span class="art-name">The Short Way</span></button><button type="button" class="art-card partial" data-art><svg viewBox="0 0 170 160" role="img" aria-label="Partial products: 28, 420 and 5,600 add up to 6,048" font-family="Courier New,monospace" font-weight="700"><text x="121" y="24" font-size="22" fill="#222" text-anchor="middle">4</text><text x="97" y="24" font-size="22" fill="#222" text-anchor="middle">6</text><text x="73" y="24" font-size="22" fill="#222" text-anchor="middle">8</text><text x="24" y="50" font-size="20" fill="#444" text-anchor="middle">×</text><circle cx="121" cy="43" r="12" fill="none" stroke="#1f6fd1" stroke-width="2.2"/><text x="121" y="50" font-size="20" fill="#1f6fd1" text-anchor="middle">7</text><line x1="14" y1="60" x2="140" y2="60" stroke="#333" stroke-width="2.5" stroke-linecap="round"/><text x="121" y="80" font-size="20" fill="#222" text-anchor="middle">8</text><text x="97" y="80" font-size="20" fill="#222" text-anchor="middle">2</text><text x="121" y="102" font-size="20" fill="#222" text-anchor="middle">0</text><text x="97" y="102" font-size="20" fill="#222" text-anchor="middle">2</text><text x="73" y="102" font-size="20" fill="#222" text-anchor="middle">4</text><text x="121" y="124" font-size="20" fill="#222" text-anchor="middle">0</text><text x="97" y="124" font-size="20" fill="#222" text-anchor="middle">0</text><text x="73" y="124" font-size="20" fill="#222" text-anchor="middle">6</text><text x="49" y="124" font-size="20" fill="#222" text-anchor="middle">5</text><text x="24" y="124" font-size="20" fill="#444" text-anchor="middle">+</text><line x1="14" y1="132" x2="140" y2="132" stroke="#333" stroke-width="2.5" stroke-linecap="round"/><text x="121" y="153" font-size="20" fill="#222" text-anchor="middle">8</text><text x="97" y="153" font-size="20" fill="#222" text-anchor="middle">4</text><text x="73" y="153" font-size="20" fill="#222" text-anchor="middle">0</text><text x="49" y="153" font-size="20" fill="#222" text-anchor="middle">6</text><rect x="34" y="136" width="100" height="23" rx="10" fill="none" stroke="#d62828" stroke-width="2.5"/></svg><span class="art-name">Partial Products</span></button><button type="button" class="art-card area" data-art><svg viewBox="0 0 170 160" role="img" aria-label="Area model: 7 times 800, 60 and 4 is 5,600, 420 and 28" font-family="Courier New,monospace" font-weight="700"><text x="54" y="28" font-size="15" fill="#222" text-anchor="middle">800</text><text x="114" y="28" font-size="15" fill="#222" text-anchor="middle">60</text><text x="150" y="28" font-size="15" fill="#222" text-anchor="middle">4</text><text x="10" y="78" font-size="18" fill="#222" text-anchor="middle">7</text><rect x="20" y="38" width="68" height="70" fill="#eef6ff" stroke="#1b4f8a" stroke-width="2.5"/><rect x="88" y="38" width="52" height="70" fill="#eef6ff" stroke="#1b4f8a" stroke-width="2.5"/><rect x="140" y="38" width="22" height="70" fill="#eef6ff" stroke="#1b4f8a" stroke-width="2.5"/><text x="54" y="62" font-size="9" font-weight="400" fill="#445" text-anchor="middle">7 × 800</text><text x="54" y="84" font-size="14" fill="#1e7d46" text-anchor="middle">5,600</text><text x="114" y="62" font-size="9" font-weight="400" fill="#445" text-anchor="middle">7 × 60</text><text x="114" y="84" font-size="14" fill="#1e7d46" text-anchor="middle">420</text><text x="151" y="84" font-size="13" fill="#1e7d46" text-anchor="middle">28</text><text x="88" y="134" font-size="13" fill="#334" text-anchor="middle">5,600 + 420 + 28</text><text x="88" y="154" font-size="15" fill="#222" text-anchor="middle">= 6,048</text></svg><span class="art-name">Area Model</span></button></div>
+    <button type="button" id="guest-start" class="big-btn hidden" data-guest-start
+      data-guest-try="Any size, any way, the way a student does it." data-guest-key="A worked example with every box filled in. Printable.">▶ Start</button>
+    <div class="login-box">
+      <label for="name-select">👤 Select your name:</label>
+      <select id="name-select"><option value="">-- Choose your name --</option></select>
+      <div id="pin-section" class="hidden">
+        <label for="student-pin" id="pin-label">🔒 Enter your student number:</label>
+        <input type="password" id="student-pin" placeholder="Student number…" autocomplete="new-password">
+        <div id="guest-name-section" class="hidden">
+          <label for="guest-display-name">✏️ Enter your first name:</label>
+          <input type="text" id="guest-display-name" placeholder="e.g. Henry" maxlength="20">
+        </div>
+        <button type="button" class="big-btn" id="sign-in">✅ Sign In</button>
+      </div>
+      <div class="login-error" id="login-error" role="alert"></div>
+    </div>
+    <div class="teacher-link"><span onclick="app.promptTeacherReview()" style="font-size:0.75rem;color:#767676;cursor:pointer;user-select:none;">Teacher Access</span></div>
+  </section>
+
+  <!-- 📌 an assignment from Mr. O -->
+  <section id="assign-screen" class="screen hidden">
+    <div class="student-bar"><span>👋 Hi, <strong class="student-name"></strong>!</span><button type="button" class="link-btn js-signout">Not you?</button></div>
+    <div class="banner">
+      <p id="assign-checking">⏳ Getting your practice ready…</p>
+      <div id="assign-body" class="hidden">
+        <p class="eyebrow" id="assign-eyebrow"></p>
+        <p class="what" id="assign-what"></p>
+        <p class="goal" id="assign-goal"></p>
+        <p class="how" id="assign-how"></p>
+        <div id="assign-progress"><div class="bar"><span id="assign-bar"></span></div><p id="assign-count"></p></div>
+        <p class="more" id="assign-more"></p>
+        <button type="button" class="big-btn" id="assign-go">▶️ Start</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- pick: size, way, level -->
+  <section id="menu-screen" class="screen hidden">
+    <div class="student-bar"><span>👋 Hi, <strong class="student-name" id="student-name-display"></strong>!</span><button type="button" class="link-btn js-signout">Not you?</button></div>
+    <p class="pick-prompt"><button type="button" class="say" data-say="" id="menu-say" aria-label="Listen">🔊</button><span id="menu-title"></span></p>
+    <div class="choices" id="menu-choices"></div>
+    <button type="button" class="back-btn hidden" id="menu-back"></button>
+    <div id="today" class="hidden"><h2>Today</h2><div id="today-list"></div></div>
+  </section>
+
+  <!-- one problem -->
+  <section id="play-screen" class="screen hidden">
+    <p class="sub" id="play-sub"></p>
+    <div class="top-line"><span id="tag" class="tag"></span><div id="stages" class="stages" aria-hidden="true"></div><span id="score" class="score"></span></div>
+    <div class="work-grid">
+      <div class="work-wrap"><div id="work"></div><div class="legend" id="legend"><span class="dash"></span> = a regrouped number</div></div>
+      <div class="side">
+        <div class="msg"><button type="button" class="say" id="dirSay" aria-label="Hear the direction again">🔊</button><span id="dirText"></span></div>
+        <div id="helper" class="helper"></div>
+        <button type="button" class="chk row-chk hidden" id="rowChk" disabled>✓ Check</button>
+        <div class="msg hint hidden" id="hintBox" role="status"><button type="button" class="say" id="hintSay" aria-label="Hear the hint again">🔊</button><span id="hintText"></span></div>
+      </div>
+    </div>
+    <div id="done-box" class="done-box hidden">
+      <div class="result" id="result"></div>
+      <div class="stats" id="stats"></div>
+      <button type="button" class="big-btn hidden" id="next-btn">Next problem →</button>
+    </div>
+    <button type="button" class="back-btn" id="finish-btn">🏁 Finish<span class="btn-sub">See how you did. Your practice is saved.</span></button>
+  </section>
+
+  <!-- how the round went -->
+  <section id="end-screen" class="screen hidden">
+    <h2 id="end-title"></h2>
+    <p class="end-line" id="end-right"></p>
+    <p class="end-line" id="end-boxes"></p>
+    <div id="end-list"></div>
+    <button type="button" class="big-btn" id="again-btn">🔄 More like these<span class="btn-sub">Same size and way. New numbers.</span></button>
+    <button type="button" class="big-btn second" id="menu-btn">📋 Back to My Menu<span class="btn-sub">Pick something else. You stay signed in.</span></button>
+  </section>
+
+  <!-- teacher -->
+  <section id="teacher-screen" class="screen hidden">
+    <div class="t-bar"><span class="t-title">🧑‍🏫 Teacher</span><span class="t-note">Nothing here is saved or sent.</span><button type="button" class="t-exit" onclick="app.exitTeacher()">✕ Exit teacher</button></div>
+    <h3>Size</h3><div class="t-row" id="t-sizes"></div>
+    <h3>Way</h3><div class="t-row" id="t-ways"></div>
+    <h3>Level</h3><div class="t-row" id="t-levels"></div>
+    <p class="t-picked" id="t-picked"></p>
+    <div class="t-actions">
+      <button type="button" class="t-act" id="t-try" onclick="app.teacherTry()">👀 Try it as a student<span>This size, way and level, the way a student does it. Nothing is saved.</span></button>
+      <button type="button" class="t-act" id="t-key" onclick="app.teacherKey()">✅ Worked example<span>A problem of this kind with every box filled in. New numbers any time. You can print it.</span></button>
+    </div>
+    <p class="t-note" id="t-locked"></p>
+  </section>
+  <section id="key-screen" class="screen hidden">
+    <div class="t-bar"><span class="t-title" id="key-title"></span>
+      <button type="button" class="t-exit" onclick="app.newExample()">🔄 New numbers</button>
+      <button type="button" class="t-exit" onclick="window.print()">🖨️ Print</button>
+      <button type="button" class="t-exit" onclick="app.openTeacher()">← Teacher screen</button></div>
+    <h2 id="key-print-head"></h2>
+    <div id="key-work"></div>
+    <p class="result"><span id="key-problem"></span> = <span class="key-right" id="key-answer"></span></p>
+    <ol id="key-steps"></ol>
+  </section>
+</main>
+
+<div id="pin-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="pin-modal-title"><div class="pin-inner">
+  <h3 id="pin-modal-title">🧑‍🏫 Teacher</h3><p>Enter the Teacher PIN.</p>
+  <input type="password" id="pin-modal-input" placeholder="Teacher PIN…" maxlength="10" autocomplete="off" aria-label="Teacher PIN">
+  <div id="pin-modal-error" role="alert"></div>
+  <button type="button" class="chk" id="pin-ok">✅ Confirm</button> <button type="button" class="chk gray" id="pin-cancel">✕ Cancel</button>
+</div></div>
+<div id="teach-bar" class="hidden"><span id="teach-what"></span><button type="button" id="teach-back" onclick="app.backToTeacher()">← Teacher screen</button></div>
+
+<script src="share.js?v=d3cffeb7"></script>
+<!-- Ava (Marcos 12/3: "i want ava"): every sentence the site can say is recorded (tools/make_ava.py); ava-voice.js is the QPS hub's
+     player, unchanged, and plays a line's sentences one after another. A sentence with no recording would fall back to the device voice. -->
+<script src="ava-lines.js?v=898177da"></script>
+<script src="ava-voice.js?v=78993ad1"></script>
+<script src="js/banned.js?v=92af3c46"></script>
+<script src="js/numbers.js?v=4acc4f1c"></script>
+<script src="js/grid.js?v=0a78bd79"></script>
+<script src="js/adding.js?v=4ea2c4ac"></script>
+<script src="js/way-short.js?v=676415bf"></script>
+<script src="js/way-partial.js?v=35d4b582"></script>
+<script src="js/way-area.js?v=a4f8518b"></script>
+<script src="js/roster.js?v=ccdae185"></script>
+<script src="js/speech.js?v=8e031531"></script>
+<script src="js/voice.js?v=6ef258d1"></script>
+<script src="js/player.js?v=966dcca1"></script>
+<script src="js/saving.js?v=b6c0ba4a"></script>
+<script src="js/assign.js?v=e64352e0"></script>
+<script src="js/round.js?v=d4387b5e"></script>
+<script src="js/teacher.js?v=6db2d4ec"></script>
+<script src="js/app.js?v=0d8ddc8b"></script>
+</body>
+</html>
